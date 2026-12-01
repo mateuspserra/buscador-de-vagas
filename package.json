@@ -1,0 +1,24 @@
+{
+  "name": "buscador-de-vagas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Coleta vagas em vários sites, remove duplicadas, filtra e dá uma nota para cada vaga conforme o perfil.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "buscar": "node --disable-warning=ExperimentalWarning src/main.ts buscar",
+    "vagas": "node --disable-warning=ExperimentalWarning src/main.ts vagas",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "node-html-parser": "^9.0.7",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.10",
+    "typescript": "^7.0.2"
+  }
+}

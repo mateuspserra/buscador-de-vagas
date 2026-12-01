@@ -1,0 +1,7 @@
+node_modules/
+data/
+config/perfil.json
+config/preferencias.yaml
+*.log
+*.db
+.env

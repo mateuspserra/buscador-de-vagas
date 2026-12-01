@@ -1,0 +1,20 @@
+{
+  "nome": "Fulano de Tal",
+  "email": null,
+  "telefone": null,
+  "cidade": "São Paulo",
+  "estado": "SP",
+  "links": [],
+  "resumo": "Estudante de Análise e Desenvolvimento de Sistemas com conhecimentos em suporte técnico, Python e SQL.",
+  "cargo_atual": null,
+  "senioridade": "junior",
+  "anos_experiencia": 1,
+  "experiencias": [],
+  "formacao": [
+    { "instituicao": "Faculdade Exemplo", "curso": "Análise e Desenvolvimento de Sistemas", "nivel": "tecnólogo", "inicio": "2026", "fim": null, "status": "cursando" }
+  ],
+  "certificacoes": [],
+  "habilidades": { "tecnicas": ["Python", "SQL", "Windows", "Suporte técnico"], "comportamentais": ["Comunicação", "Organização"] },
+  "idiomas": [],
+  "cargos_sugeridos": ["Suporte Técnico", "Desenvolvedor Júnior"]
+}

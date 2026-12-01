@@ -1,0 +1,36 @@
+# Copie para config/preferencias.yaml e ajuste ao seu perfil.
+cargos_alvo:
+  - Suporte Técnico
+  - Help Desk
+  - Desenvolvedor Júnior
+palavras_chave:
+  - Suporte técnico
+  - Windows
+  - Python
+  - SQL
+palavras_excluir:
+  - sênior
+  - coordenador
+localizacao:
+  modalidades: [remoto, hibrido, presencial]
+  estados: [SP]
+  cidades: [São Paulo]
+regime: [CLT, Estágio]
+salario_minimo: null
+empresas_bloqueadas: []
+empresas_somente_ti: []
+incluir_banco_de_talentos: false
+triagem:
+  vagas_por_cargo: 60
+  recentes_dias: 3
+  max_avaliar_ia: 30
+  lote_ia: 6
+  score_revisar: 60
+  score_aplicar: 80
+  repeticao:
+    max_por_empresa: 2
+    janela_dias: 30
+llm:
+  executavel: auto
+  orcamento_diario: 100
+fontes: [gupy, linkedin, infojobs, vagascom, catho, recrutei]
